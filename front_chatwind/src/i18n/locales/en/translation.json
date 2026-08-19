@@ -1,0 +1,35 @@
+{
+  "app": {
+    "name": "ChatWinD"
+  },
+  "login": {
+    "title": "Sign in",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Enter",
+    "usernameRequired": "Username is required",
+    "passwordRequired": "Password is required",
+    "error": "Could not sign in"
+  },
+  "radar": {
+    "title": "Online users",
+    "empty": "No one else is online yet",
+    "selectHint": "Select users to start a private or group chat"
+  },
+  "chat": {
+    "global": "Global",
+    "group": "Group",
+    "private": "Private chat",
+    "startGroup": "Start group chat",
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "noMessages": "No messages in this room yet"
+  },
+  "nav": {
+    "logout": "Log out"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to chat"
+  }
+}

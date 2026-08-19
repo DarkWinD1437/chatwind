@@ -1,0 +1,1 @@
+cd front_chatwind && pnpm exec lint-staged

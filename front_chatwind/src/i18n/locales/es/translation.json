@@ -1,0 +1,35 @@
+{
+  "app": {
+    "name": "ChatWinD"
+  },
+  "login": {
+    "title": "Iniciar sesión",
+    "username": "Nombre de usuario",
+    "password": "Contraseña",
+    "submit": "Entrar",
+    "usernameRequired": "El nombre de usuario es obligatorio",
+    "passwordRequired": "La contraseña es obligatoria",
+    "error": "No se pudo iniciar sesión"
+  },
+  "radar": {
+    "title": "Usuarios conectados",
+    "empty": "Todavía no hay nadie más conectado",
+    "selectHint": "Seleccioná usuarios para chatear en privado o armar un grupo"
+  },
+  "chat": {
+    "global": "Global",
+    "group": "Grupal",
+    "private": "Chat privado",
+    "startGroup": "Crear chat grupal",
+    "placeholder": "Escribí un mensaje...",
+    "send": "Enviar",
+    "noMessages": "Todavía no hay mensajes en esta sala"
+  },
+  "nav": {
+    "logout": "Cerrar sesión"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "back": "Volver al chat"
+  }
+}

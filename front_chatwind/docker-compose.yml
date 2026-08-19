@@ -1,0 +1,16 @@
+services:
+  chatwind-front:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:4000/api}
+        VITE_SOCKET_URL: ${VITE_SOCKET_URL:-http://localhost:4000}
+    container_name: chatwind-front
+    ports:
+      - '${WEB_PORT:-8090}:80'
+    restart: unless-stopped
+    # Cuando el backend (API REST + Socket.IO) tenga su propio Dockerfile,
+    # agregalo acá como otro servicio en esta misma red para que se vean
+    # entre sí por nombre de servicio (ej: http://chatwind-api:4000) en
+    # lugar de localhost.
